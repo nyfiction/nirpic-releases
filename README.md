@@ -30,3 +30,10 @@ NirPic isn't from an identified Apple developer, so macOS blocks the installer t
 
 NirPic is installed in your Applications folder. After that it opens normally, and you can also
 right-click pictures in Finder and choose **Open With > NirPic**.
+
+## Licence and trademarks
+
+NirPic is free to use, under the MIT licence: see [LICENSE](LICENSE).
+
+All product and company names (macOS, Windows, Logic Pro, VST and others) are trademarks of their owners. They are named
+only to say what the software works with; NY isn't affiliated with those companies or endorsed by them.
