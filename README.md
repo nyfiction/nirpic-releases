@@ -19,16 +19,12 @@ Get the latest installer here: **https://github.com/nyfiction/nirpic-releases/re
 
 Download the `.pkg` file listed under "Assets".
 
-## First launch
+## Installing
 
-NirPic isn't from an identified Apple developer, so macOS blocks the installer the first time:
+Double-click the downloaded `.pkg` and follow the installer. It is signed with an Apple developer certificate and checked
+by Apple. It asks for your Mac's password because it installs into the Applications folder.
 
-1. Double-click the downloaded `.pkg`. macOS says it can't be opened. Click **Done** (or OK).
-2. Open **System Settings > Privacy & Security**.
-3. Scroll down to the message about the NirPic installer and click **Open Anyway**.
-4. Confirm with your password or Touch ID, then follow the installer.
-
-NirPic is installed in your Applications folder. After that it opens normally, and you can also
+NirPic is installed in your Applications folder. You can also
 right-click pictures in Finder and choose **Open With > NirPic**.
 
 ## Licence and trademarks
